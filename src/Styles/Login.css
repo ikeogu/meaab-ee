@@ -1,0 +1,238 @@
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 15px;
+  background-color: #FFFFFF;
+  gap: 80px;
+ }
+ .login-form {
+  flex: 1;
+  width: 700px;
+  height: 600px;
+  
+}
+.login-form h2 {
+  color: #3620B3;
+  font-size: 36px;
+  font-weight: 500;
+  text-align: center;
+  font-family: "Roboto", sans-serif;
+  line-height: 44px;
+  letter-spacing: 0px;
+  margin-bottom: 20px;
+}
+.login-form p {
+  color: #3620B3;
+  line-height: 24px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  font-weight: 400;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+.login-form form {
+  display: flex;
+  flex-direction: column;
+}
+.first {
+  border: 1px solid #3620B3;
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  width: 100%;
+  height: 50px;
+  padding-top: 17px;
+  padding-left: 32px;
+  padding-right: 32px;
+  padding-bottom: 17px;
+  margin-bottom: 20px;
+  font-family: "Roboto", sans-serif;
+  color: #3620B3;
+  font-size: 16px;
+  font-weight: 400;
+ }
+ .options {
+  display: flex;
+  justify-content: space-between;
+  color:  #3620B3;
+  padding: 20px;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.forgot-password {
+ text-decoration: none;
+}
+.btn-primary {
+  background-color: #3620B3;
+  color: #fff;
+  border: 1px solid #3620B3;
+  padding: 17px 200px 17px 200px;
+  border-radius: 10px;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+}
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #3620B3; 
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #3620B3;
+}
+
+.divider:not(:empty)::before {
+  margin-right: 0.75em;
+}
+
+.divider:not(:empty)::after {
+  margin-left: 0.75em;
+}
+
+.divider span {
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+.google{
+  border: 1px solid #3620B3;
+  background-color: #FFFFFF;
+  font-family: "Roboto", sans-serif;
+  line-height: 24px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #3620B3;
+  padding: 17px 200px 17px 200px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+.terms {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #3620B3;
+  margin-top: 20px;
+}
+.terms a {
+  color: #3620B3;
+  text-decoration: none;
+  font-weight: 500;
+}
+.login-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  padding: 30px;
+}
+
+.login-image img {
+  width: 90%;
+  max-width: 600px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+@media (max-width: 1024px) {
+  .login-container {
+    flex-direction: column;
+    gap: 40px;
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .login-form {
+    width: 90%;
+    height: auto;
+  }
+
+  .btn-primary,
+  .google {
+    padding: 15px 100px;
+  }
+
+  .login-image img {
+    width: 100%;
+    max-width: 500px;
+  }
+}
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 30px;
+    padding: 30px 15px;
+  }
+
+  .login-form {
+    width: 100%;
+    padding: 0;
+  }
+
+  .login-form h2 {
+    font-size: 28px;
+  }
+
+  .login-form p {
+    font-size: 14px;
+  }
+
+  .first {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .options {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 0;
+  }
+  .btn-primary,
+  .google {
+    width: 100%;
+    padding: 15px;
+  }
+  .divider {
+    margin: 20px 0;
+  }
+  .login-image {
+    order: -1;
+    padding: 10px;
+  }
+
+  .login-image img {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .terms {
+    font-size: 13px;
+  }
+}
+@media (max-width: 480px) {
+  .login-form h2 {
+    font-size: 24px;
+  }
+ .btn-primary,
+  .google {
+    font-size: 14px;
+    padding: 14px;
+  }
+ .first {
+    font-size: 14px;
+    padding: 14px;
+  }
+}
